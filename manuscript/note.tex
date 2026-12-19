@@ -1,0 +1,330 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Alsinai and Ahmed's problem on the lower detour different-distance number of lollipops},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Graph theory; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\ddD}{\mathrm{dd}_{D}}
+\title{Alsinai and Ahmed's problem on the lower detour\\
+different-distance number of lollipops}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer the lollipop case of Alsinai and Ahmed's Problem~4.3
+(arXiv:2611.26653v1, p.~13) by reducing maximality to two conditions
+on arithmetic progressions. For a path of length $n\ge1$ attached to
+a triangle, the lower detour different-distance number is two.
+For a clique of order $m\ge4$, it is $n+1$, $m-1$ or three according
+as $n$ is less than, equal to or greater than $m-1$.
+In the triangle case, odd primes index all maximal sets other than
+the full path once the vertex off the path is fixed.
+The formula holds for any Hamiltonian-connected graph in place of the clique.
+\end{abstract}
+
+\section{The two extremal orders}
+
+Alsinai and Ahmed determined the largest order of a maximal detour
+different-distance set in a lollipop and asked for the smallest.
+Once the path is longer than the clique's detour diameter, the
+minimum is at most three, however long the path becomes.
+
+In a finite simple connected graph, $D(u,v)$ is the number of edges in a longest
+simple $u,v$-path, with $D(u,u)=0$. A nonempty proper vertex set $S$
+is a \emph{detour different-distance set} (DDD set) if each $w\notin S$
+has distinct detour distances to the vertices in $S$. Following
+Alsinai and Ahmed \cite[Definition~1.1, pp.~1--2]{AA}, write $\ddD$ and
+$\mathrm{DD}_D$ for the least and greatest orders of inclusion-maximal
+DDD sets. A larger DDD set may exist even when every one-vertex
+extension fails.
+
+The lollipop $L(m,n)$ consists of a clique $K_m$ and a path
+$a=p_0,p_1,\ldots,p_n$ meeting the clique only at $a$.
+The entire path attains the upper number $n+1$
+\cite[Theorem~2.8, p.~6]{AA}. The lower number is the missing
+lollipop entry in \cite[Table~1, p.~10]{AA}.
+
+\begin{theorem}\label{thm:main}
+Let $m\ge3$, $n\ge1$ and $d=m-1$. Then
+\[
+\ddD(L(m,n))=
+\begin{cases}
+2 & d=2,\\
+n+1 & d\ge3,\quad n<d,\\
+d & d\ge3,\quad n=d,\\
+3 & d\ge3,\quad n>d.
+\end{cases}
+\]
+\end{theorem}
+
+Alsinai and Ahmed already give $L(3,1)$ in \cite[Example~1.2, p.~2]{AA}.
+For ordinary distance, Hedetniemi, Hedetniemi, Laskar and Mulder
+\cite[Theorems~3 and~6, pp.~158--159, 161]{HH}
+derive odd spacing for independent different-distance sets in trees
+and refine composite steps on paths. Here the clique imposes a
+second restriction. It rules out one particular path index and
+can prevent even a progression of two terms from growing.
+
+\newpage
+\section{Which path vertices can accompany a clique vertex?}
+
+Put $X=V(K_m)\setminus\{a\}$. For distinct $x,y\in X$ and
+$0\le i,j\le n$ we have
+\[
+D(x,y)=d,\qquad D(x,p_i)=d+i,\qquad D(p_i,p_j)=|i-j|.
+\]
+A longest path in the clique can visit every clique vertex between
+prescribed distinct ends. A path from $x$ to $p_i$ can do this up to
+$a$ and then follow the tail. Any excursion from the tail into $X$
+and back would repeat $a$, as would a detour out of the clique between
+clique vertices.
+
+As in \cite[proof of Theorem~2.8]{AA}, no DDD set contains two vertices of $X$, since every other vertex
+sees them at equal distances. Nor can it contain $x\in X$ together
+with $a$, since some other member of $X$ remains outside and sees
+both at distance $d$. The whole path is DDD because each $x\in X$
+sees its vertices at the distinct distances $d,d+1,\ldots,d+n$.
+It is maximal by the exclusion of $x$ together with $a$, and it contains
+every DDD set disjoint from $X$. Every remaining candidate has the form
+\[
+ S(x,T)=\{x\}\cup\{p_i:i\in T\},\qquad x\in X,\quad
+ T\subseteq\{1,\ldots,n\}.
+\]
+
+\begin{lemma}\label{lem:indices}
+The set $S(x,T)$ is DDD exactly when the following implications
+hold for all nonnegative integers $k$:
+\begin{align}
+ i,j\in T,\quad i+j=2k &\ \Longrightarrow\ k\in T,\label{eq:mid}\\
+ i\in T,\quad i=d+2k &\ \Longrightarrow\ k\in T.\label{eq:shift}
+\end{align}
+If $|T|\ge2$, these conditions force $T$ to be an arithmetic progression
+with odd common difference.
+\end{lemma}
+
+\begin{proof}
+Vertices of $X\setminus\{x\}$ see the selected vertices at the distinct
+distances $d$ and $d+i$ for $i\in T$. At $p_k$, equality between
+distances to distinct $p_i,p_j$ means $2k=i+j$. Equality between
+distances to $x$ and $p_i$ means $d+k=|i-k|$, or $i=d+2k$.
+In each case $k\le n$, and the equality is allowed exactly when $p_k$
+is selected. This gives both implications, including the exclusion
+$d\notin T$ obtained by taking $k=0$ in \eqref{eq:shift}.
+
+Consecutive members have odd difference, since otherwise their midpoint
+would lie strictly between them in $T$. For three consecutive members
+$u<v<w$, the two odd differences make $(u+w)/2$ integral. By
+\eqref{eq:mid} it must equal $v$, so the differences agree.
+\end{proof}
+
+Call $T$ \emph{feasible} when it satisfies \eqref{eq:mid} and
+\eqref{eq:shift}. Every DDD superset of $S(x,T)$ keeps $x$ and
+excludes $a$ and the rest of $X$. Thus $S(x,T)$ is maximal exactly
+when $T$ is inclusion-maximal among feasible sets. The empty set
+always extends to $\{1\}$.
+
+\begin{proposition}\label{prop:triangle}
+For $d=2$ the maximal DDD sets other than the whole path are precisely
+\[
+ S(x,T_q),\qquad T_q=\{jq-2:1\le j\le\lfloor(n+2)/q\rfloor\},
+\]
+where $x\in X$ and $q$ runs over the odd primes at most $n+2$.
+Each such set has order $1+\lfloor(n+2)/q\rfloor$.
+\end{proposition}
+
+\begin{proof}
+For each such $q$, the progression $T_q$ contains every integral
+midpoint of two of its terms, since $q$ is odd. If $jq-2=2+2k$,
+then $j$ is even and $k=(j/2)q-2$ belongs to $T_q$. Thus $T_q$
+is feasible.
+
+Conversely, let $T$ be nonempty and feasible, with least element $b$.
+An even $b$ would force $(b-2)/2<b$ into $T$, so $b$ is odd.
+If $T$ has at least two elements, its second term $b+c$ is even
+by Lemma~\ref{lem:indices}. Hence $(b+c-2)/2$ belongs to $T$
+and precedes the second term. It must equal $b$, giving $c=b+2$.
+Thus in all cases, including a singleton, every $i+2$ with $i\in T$
+is divisible by $b+2$. Taking any prime divisor $q$ of this odd
+integer gives $T\subseteq T_q$. Finally $T_q\subseteq T_r$ for two
+such primes implies $r\mid q$ by considering $q-2$, so $r=q$.
+This proves maximality and exhausts the possibilities.
+\end{proof}
+
+\newpage
+\section{The minimum order}
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+\emph{Triangles.} We use Bertrand's postulate \cite{B}, which gives
+a prime strictly between $t$ and $2t$ for every integer $t\ge2$.
+When $n\ge2$, take $t=\lfloor(n+2)/2\rfloor$. The resulting odd
+prime satisfies $(n+2)/2<q\le n+2$ by integrality. For $n=1$ take
+$q=3$. Proposition~\ref{prop:triangle} now gives a maximal set of
+order two, and all sets on its list and the whole path have order
+at least two.
+
+\smallskip\noindent
+\emph{Larger cliques, $d\ge3$ and $n\le d$.}
+Every feasible set lies in $\{1,\ldots,\min(n,d-1)\}$ since $d$
+is forbidden. This interval is itself feasible, being closed under
+integral midpoints with all terms below $d$. It is therefore the
+unique maximal feasible set. Comparing its order plus one with the
+path order $n+1$ gives $1+\min(n,d-1)$.
+
+\smallskip\noindent
+\emph{Larger cliques, $d\ge3$ and $n>d$.}
+Any feasible singleton $\{j\}$ extends by adjoining whichever of $1,2$
+has parity opposite to $j$. There is no new integral midpoint between
+the two indices, and the new index is below $d$. Thus every maximal
+DDD set has order at least three.
+
+We construct a maximal feasible pair straddling $d$. Let $r=1$ for
+odd $d$ and $r=2$ for even $d$. Choose an odd prime $q$ with
+\[
+ n/2\le q\le n-r.
+\]
+Indeed, unless both $n$ and $d$ are even, use Bertrand's postulate
+with $t=\lfloor n/2\rfloor\ge2$. For odd $n$ this gives $q<n-1$,
+and for even $n$ we have $r=1$ and $q<n$. If both are even, then
+$n\ge6$ and $t=n/2-1$ gives $n/2\le q<n-2$.
+
+Set $b=\max\{r,d+1-q\}$. Both entries have the parity of $d$, and
+\[
+ 1\le b<d<b+q\le n,\qquad b\le q,\qquad b+2q>n.
+\]
+Indeed $r<d$ and $q\ge3$, while $b+q=\max\{r+q,d+1\}\le n$
+and $n\le2q$. Now $\{b,b+q\}$ is feasible. Its difference is odd,
+and its sole member above $d$ has parity opposite to $d$.
+
+Any feasible superset is a progression whose step divides $q$.
+Step one would include $d$, which is forbidden. With step $q$,
+the preceding term $b-q$ is nonpositive and the following term
+$b+2q$ exceeds $n$. Thus the pair is maximal and $S(x,\{b,b+q\})$
+has order three.
+\end{proof}
+
+\paragraph{Two examples.}
+For $L(3,8)$ the primes up to $n+2=10$ other than two are
+$3,5,7$. For each $x\in X$ the three maximal choices of path
+indices are
+\[
+  T_3=\{1,4,7\},\qquad T_5=\{3,8\},\qquad T_7=\{5\}.
+\]
+Together with the full path these give seven maximal sets.
+The singleton choice $T_7$ accounts for the minimum.
+
+In $L(5,9)$ the forbidden index is $4$. Taking $q=5$ gives $b=2$,
+so $\{x,p_2,p_7\}$ is maximal for each $x\in X$. The two possible
+steps illustrate the obstruction. Step one forces $p_4$, which ties
+with $x$ at $a$, and step five would require an additional index
+of $-3$ or $12$ to extend the pair.
+
+\paragraph{Finite comparisons.}
+For $3\le m\le7$ and $1\le n\le9$, \texttt{check.py} enumerates all
+simple paths and nonempty proper subsets. It checks both extrema
+and the full list in Proposition~\ref{prop:triangle} for triangles.
+For $m=5$ it also compares the DDD sets before and after deleting
+one clique edge, considering both choices of incidence with $a$.
+
+\newpage
+\section{Consequences}
+
+\begin{corollary}\label{cor:core}
+Replace the clique by any graph $H$ of order $m\ge3$ in which
+every two distinct vertices are ends of a Hamiltonian path.
+Attach the path of length $n\ge1$ at any vertex $a$ of $H$.
+Under any bijection from the clique to $H$ fixing $a$ and
+leaving the path unchanged, the DDD sets correspond exactly.
+In particular both extremal orders are unchanged.
+\end{corollary}
+\begin{proof}
+Elakkiya and Abhishek use this construction for the uniform number
+\cite[Theorem~14, pp.~73--74]{EA}. Distinct vertices of $H$ have
+detour distance $m-1$, and every path from $H$ to the tail goes
+through $a$. The three distance formulas of Section~2 therefore
+hold verbatim. They determine the DDD condition and all inclusions.
+\end{proof}
+
+\begin{corollary}\label{cor:induced}
+In $L(m,n)$ every DDD set induces a path, an edgeless graph or
+the disjoint union of a path and one isolated vertex.
+The two different-distance set families for geodesic and detour
+distance differ for every $m\ge3$ and $n\ge1$.
+\end{corollary}
+\begin{proof}
+Even for sets confined to the path, the midpoint argument of
+Lemma~\ref{lem:indices} applies, now allowing index zero. A step of
+one gives a path and any larger odd step gives an edgeless graph.
+In a mixed set $x$ is isolated because $a$ is absent. In particular
+$\{x,p_1\}$ is DDD, but $a$ has geodesic distance one to both.
+\end{proof}
+
+\begin{corollary}\label{cor:bar}
+In the barbell $Bb(m,n)$ of \cite[Theorem~2.8, p.~6]{AA}, $m\ge3$,
+$n\ge0$, delete the second clique except for its attachment $b$.
+A nonempty subset of the remaining $L(m,n+1)$ is DDD in the
+barbell exactly when it is DDD in that lollipop.
+\end{corollary}
+\begin{proof}
+An excursion into the deleted clique would repeat $b$, so distances
+within the lollipop are unchanged. A barbell DDD set there is proper
+in the lollipop since a deleted vertex sees all first-clique vertices
+other than its attachment at the same distance. Conversely each
+deleted vertex sees the path vertices
+at $d,d+1,\ldots,d+n+1$ from the $b$ end and the single possible
+off-path member at $2d+n+1$. These distances are distinct.
+\end{proof}
+
+These give family cases of Problems~4.2 and~4.4 of \cite[p.~13]{AA}
+and a restriction for Problem~4.3. Barbell maximality still requires
+testing extensions into the second clique.
+
+\paragraph{Formal statement.}
+In \href{https://github.com/the-omega-institute/trureturing/blob/7b1d2e853f3661f5cbab46c573339bf1429f88ab/D5/S3/Combinatorics/Graph/Lollipop/DetourDistance.lean#L924}{\texttt{DetourDistance.lean}},
+the Lean theorem
+\begin{center}
+\texttt{AlsinaiAhmed.Lollipop.lower\_detour\_different\_distance}
+\end{center}
+proves Theorem~\ref{thm:main}
+for all $d\ge2$ and $n\ge1$. The attachment has label $d$ and $p_i$ has
+label $d+i$. Lemma~\ref{lem:indices} corresponds to the file's
+\texttt{mixed\_ddd\_iff} and \texttt{feasible\_progression}.
+Proposition~\ref{prop:triangle} and Corollaries~\ref{cor:core}--\ref{cor:bar}
+have written proofs here.
+
+\begin{thebibliography}{9}
+\bibitem{AA} A. Alsinai and H. Ahmed,
+\emph{Detour different-distance sets in graphs},
+\href{https://arxiv.org/abs/2611.26653v1}{arXiv:2611.26653v1}
+(2026).
+\bibitem{HH} J. T. Hedetniemi, S. T. Hedetniemi, R. C. Laskar and H. M. Mulder,
+\href{https://doi.org/10.22049/CCO.2019.26467.1115}{\emph{Different-distance sets in a graph}},
+Commun. Comb. Optim. \textbf{4} (2019), 151--171.
+\bibitem{EA} M. Elakkiya and K. Abhishek,
+\href{https://ijpam.eu/contents/2018-120-1/6/6.pdf}{\emph{Uniform numbers of cyclic graphs}},
+Int. J. Pure Appl. Math. \textbf{120} (2018), 67--75.
+doi:10.12732/ijpam.v120i1.6.
+\bibitem{B} E. W. Weisstein,
+\href{https://mathworld.wolfram.com/BertrandsPostulate.html}{\emph{Bertrand's postulate}},
+MathWorld, opening paragraph.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

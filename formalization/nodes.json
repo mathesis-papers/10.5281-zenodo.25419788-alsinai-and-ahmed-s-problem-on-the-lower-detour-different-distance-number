@@ -1,0 +1,238 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:alsinai-ahmed-lollipop-lower-detour-number:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "7b1d2e853f3661f5cbab46c573339bf1429f88ab",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/7b1d2e853f3661f5cbab46c573339bf1429f88ab/D5/S3/Combinatorics/Graph/Lollipop/DetourDistance.lean"
+      },
+      "lineage": "collected:alsinai-ahmed-lollipop-lower-detour-number:s1",
+      "macros": {
+        "\\ddD": "\\mathrm{dd}_{D}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alsinai-ahmed-lollipop-lower-detour-number",
+      "scope": "in_scope",
+      "statement": "Let $m\\ge3$, $n\\ge1$ and $d=m-1$. Then\n\\[\n\\ddD(L(m,n))=\n\\begin{cases}\n2 & d=2,\\\\\nn+1 & d\\ge3,\\quad n<d,\\\\\nd & d\\ge3,\\quad n=d,\\\\\n3 & d\\ge3,\\quad n>d.\n\\end{cases}\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Alsinai and Ahmed's problem on the lower detour different-distance number of lollipops",
+      "toolchain": null,
+      "version": 2,
+      "work": "alsinai-ahmed-lollipop-lower-detour-number"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:alsinai-ahmed-lollipop-lower-detour-number:2:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "7b1d2e853f3661f5cbab46c573339bf1429f88ab",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/7b1d2e853f3661f5cbab46c573339bf1429f88ab/D5/S3/Combinatorics/Graph/Lollipop/DetourDistance.lean"
+      },
+      "lineage": "collected:alsinai-ahmed-lollipop-lower-detour-number:s2",
+      "macros": {
+        "\\ddD": "\\mathrm{dd}_{D}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alsinai-ahmed-lollipop-lower-detour-number",
+      "scope": "in_scope",
+      "statement": "The set $S(x,T)$ is DDD exactly when the following implications\nhold for all nonnegative integers $k$:\n\\begin{align}\n i,j\\in T,\\quad i+j=2k &\\ \\Longrightarrow\\ k\\in T,\\\\\n i\\in T,\\quad i=d+2k &\\ \\Longrightarrow\\ k\\in T.\n\\end{align}\nIf $|T|\\ge2$, these conditions force $T$ to be an arithmetic progression\nwith odd common difference.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Alsinai and Ahmed's problem on the lower detour different-distance number of lollipops",
+      "toolchain": null,
+      "version": 2,
+      "work": "alsinai-ahmed-lollipop-lower-detour-number"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:alsinai-ahmed-lollipop-lower-detour-number:2:s3",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "7b1d2e853f3661f5cbab46c573339bf1429f88ab",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/7b1d2e853f3661f5cbab46c573339bf1429f88ab/D5/S3/Combinatorics/Graph/Lollipop/DetourDistance.lean"
+      },
+      "lineage": "collected:alsinai-ahmed-lollipop-lower-detour-number:s3",
+      "macros": {
+        "\\ddD": "\\mathrm{dd}_{D}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alsinai-ahmed-lollipop-lower-detour-number",
+      "scope": "in_scope",
+      "statement": "For $d=2$ the maximal DDD sets other than the whole path are precisely\n\\[\n S(x,T_q),\\qquad T_q=\\{jq-2:1\\le j\\le\\lfloor(n+2)/q\\rfloor\\},\n\\]\nwhere $x\\in X$ and $q$ runs over the odd primes at most $n+2$.\nEach such set has order $1+\\lfloor(n+2)/q\\rfloor$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Alsinai and Ahmed's problem on the lower detour different-distance number of lollipops",
+      "toolchain": null,
+      "version": 2,
+      "work": "alsinai-ahmed-lollipop-lower-detour-number"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:alsinai-ahmed-lollipop-lower-detour-number:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "7b1d2e853f3661f5cbab46c573339bf1429f88ab",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/7b1d2e853f3661f5cbab46c573339bf1429f88ab/D5/S3/Combinatorics/Graph/Lollipop/DetourDistance.lean"
+      },
+      "lineage": "collected:alsinai-ahmed-lollipop-lower-detour-number:s4",
+      "macros": {
+        "\\ddD": "\\mathrm{dd}_{D}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alsinai-ahmed-lollipop-lower-detour-number",
+      "scope": "in_scope",
+      "statement": "Replace the clique by any graph $H$ of order $m\\ge3$ in which\nevery two distinct vertices are ends of a Hamiltonian path.\nAttach the path of length $n\\ge1$ at any vertex $a$ of $H$.\nUnder any bijection from the clique to $H$ fixing $a$ and\nleaving the path unchanged, the DDD sets correspond exactly.\nIn particular both extremal orders are unchanged.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Alsinai and Ahmed's problem on the lower detour different-distance number of lollipops",
+      "toolchain": null,
+      "version": 2,
+      "work": "alsinai-ahmed-lollipop-lower-detour-number"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:alsinai-ahmed-lollipop-lower-detour-number:2:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "7b1d2e853f3661f5cbab46c573339bf1429f88ab",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/7b1d2e853f3661f5cbab46c573339bf1429f88ab/D5/S3/Combinatorics/Graph/Lollipop/DetourDistance.lean"
+      },
+      "lineage": "collected:alsinai-ahmed-lollipop-lower-detour-number:s5",
+      "macros": {
+        "\\ddD": "\\mathrm{dd}_{D}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alsinai-ahmed-lollipop-lower-detour-number",
+      "scope": "in_scope",
+      "statement": "In $L(m,n)$ every DDD set induces a path, an edgeless graph or\nthe disjoint union of a path and one isolated vertex.\nThe two different-distance set families for geodesic and detour\ndistance differ for every $m\\ge3$ and $n\\ge1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Alsinai and Ahmed's problem on the lower detour different-distance number of lollipops",
+      "toolchain": null,
+      "version": 2,
+      "work": "alsinai-ahmed-lollipop-lower-detour-number"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:alsinai-ahmed-lollipop-lower-detour-number:2:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "7b1d2e853f3661f5cbab46c573339bf1429f88ab",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/7b1d2e853f3661f5cbab46c573339bf1429f88ab/D5/S3/Combinatorics/Graph/Lollipop/DetourDistance.lean"
+      },
+      "lineage": "collected:alsinai-ahmed-lollipop-lower-detour-number:s6",
+      "macros": {
+        "\\ddD": "\\mathrm{dd}_{D}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alsinai-ahmed-lollipop-lower-detour-number",
+      "scope": "in_scope",
+      "statement": "In the barbell $Bb(m,n)$ of \\cite[Theorem~2.8, p.~6]{AA}, $m\\ge3$,\n$n\\ge0$, delete the second clique except for its attachment $b$.\nA nonempty subset of the remaining $L(m,n+1)$ is DDD in the\nbarbell exactly when it is DDD in that lollipop.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Alsinai and Ahmed's problem on the lower detour different-distance number of lollipops",
+      "toolchain": null,
+      "version": 2,
+      "work": "alsinai-ahmed-lollipop-lower-detour-number"
+    }
+  ]
+}

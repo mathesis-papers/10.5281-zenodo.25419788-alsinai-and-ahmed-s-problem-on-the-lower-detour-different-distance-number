@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 67210,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "200b4333248855c0a0367af3ede3f6d96e9b83a03c3f57dad82a1d9518b66ed8",
+      "sha256": "200b4333248855c0a0367af3ede3f6d96e9b83a03c3f57dad82a1d9518b66ed8"
+    },
+    "source": {
+      "bytes": 8065,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "1b92458f74c40f476aa0fd11c3e1817f0241abfed44b646de511167b294721fd",
+      "sha256": "1b92458f74c40f476aa0fd11c3e1817f0241abfed44b646de511167b294721fd"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer the lollipop case of Alsinai and Ahmed's Problem 4.3 (arXiv:2611.26653v1, p. 13) by reducing maximality to two conditions on arithmetic progressions. For a path of length n ≥ 1 attached to a triangle, the lower detour different-distance number is two. For a clique of order m ≥ 4, it is n + 1, m − 1 or three according as n is less than, equal to or greater than m − 1. In the triangle case, odd primes index all maximal sets other than the full path once the vertex off the path is fixed. The formula holds for any Hamiltonian-connected graph in place of the clique.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "7b1d2e853f3661f5cbab46c573339bf1429f88ab",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/7b1d2e853f3661f5cbab46c573339bf1429f88ab/D5/S3/Combinatorics/Graph/Lollipop/DetourDistance.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 67210,
+      "sha256": "200b4333248855c0a0367af3ede3f6d96e9b83a03c3f57dad82a1d9518b66ed8",
+      "url": "/api/v1/collected-papers/alsinai-ahmed-lollipop-lower-detour-number/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T14:30:13.501083047Z",
+    "record": "alsinai-ahmed-lollipop-lower-detour-number",
+    "repository_name": "10.5281-zenodo.25419788-alsinai-and-ahmed-s-problem-on-the-lower-detour-different-distance-number",
+    "source": {
+      "bytes": 8065,
+      "sha256": "1b92458f74c40f476aa0fd11c3e1817f0241abfed44b646de511167b294721fd",
+      "url": "/api/v1/collected-papers/alsinai-ahmed-lollipop-lower-detour-number/files/source?version=2"
+    },
+    "title": "Alsinai and Ahmed's problem on the lower detour different-distance number of lollipops",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T14:30:13.501083047Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "alsinai-ahmed-lollipop-lower-detour-number"
+  }
+}
