@@ -5,13 +5,15 @@
 We answer the lollipop case of Alsinai and Ahmed's Problem 4.3 (arXiv:2611.26653v1, p. 13) by reducing maximality to two conditions on arithmetic progressions. For a path of length n ≥ 1 attached to a triangle, the lower detour different-distance number is two. For a clique of order m ≥ 4, it is n + 1, m − 1 or three according as n is less than, equal to or greater than m − 1. In the triangle case, odd primes index all maximal sets other than the full path once the vertex off the path is fixed. The formula holds for any Hamiltonian-connected graph in place of the clique.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25419789](https://doi.org/10.5281/zenodo.25419789)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25419788](https://doi.org/10.5281/zenodo.25419788)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [alsinai-ahmed-lollipop-lower-detour-number](https://mathesis-omega-research.apps.chrono-ai.fun/papers/alsinai-ahmed-lollipop-lower-detour-number?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Alsinai and Ahmed's problem on the lower detour different-distance number of lollipops. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/alsinai-ahmed-lollipop-lower-detour-number?version=2
+Haobo Ma, Wenlin Zhang (2026). Alsinai and Ahmed's problem on the lower detour different-distance number of lollipops. Mathesis, version 2. https://doi.org/10.5281/zenodo.25419789
 
 ## Statement progress
 
